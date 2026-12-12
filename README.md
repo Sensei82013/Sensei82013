@@ -5,7 +5,7 @@
 Hi there 👋
 I'm Tobi, an electrical engineer from US+Argentina. 
 
-**🌱 Interests:**<br />
+**Interests:**<br />
 Mixing Engineering and Art.<br />
 Wildlife Photography.<br />
 Scuba diving.<br />
