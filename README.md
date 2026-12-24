@@ -2,25 +2,19 @@
 <tr>
 <td valign="top" width="60%">
 
-# 👋 Hi, I'm Tobi
+# Hi, I'm Tobi
 
-I'm an electrical engineer from US+Argentina.
+Some labels about me: 
+I'm an electrical engineer from US+Argentina,
 
-I'm a believer you can do anything you choose in this world.
+a vegetarian drummer, artist, sci-fi nerd, and maker at heart.
 
-That doesn't mean everything is worth doing, but it is possible.
+Currently working the coolest job at Base Power, America's modern Power Company in Austin, Texas
 
-No matter what it is one desires, it requires:<br>specific goals.. time. discipline.. but most importantly,
+Love to meet people others with shared interests and see the world through the lenses of anyone I share the world with
 
-an insatiable desire to improve.
 
-It is my desire to become the best version of myself as I can achieve.
 
-Now, I don't know what that entails for me 20 years in the future,
-
-but I do know what it means I should do right now:
-
-Leverage my passions and skills, solving problems while contributing on a team who carries the highest standards and strongest work ethics.
 
 </td>
 <td valign="top" align="center">
@@ -35,9 +29,10 @@ Leverage my passions and skills, solving problems while contributing on a team w
 <tr>
 <td valign="middle">
 
-**Interests:**<br />
+**Specific Interests:**<br />
 Mixing Engineering and Art.<br />
 Wildlife Photography.<br />
+Weightlifting.<br />
 Scuba diving.<br />
 Philosophy.<br />
 Drumming.<br />
@@ -89,13 +84,6 @@ Drumming.<br />
 </tr>
 </table>
 
-## Value goals & discipline
-
-<table>
-<tr>
-<td valign="top" width="27%">
-<p><img src="about/about-14.webp" width="220" alt="Lockscreen reminders about goals, high standards, honesty, and good habits" /><br>This is my lockscreen wallpaper</p>
-</td>
 <td valign="top" width="46%">
 <p><img src="about/about-15.webp" width="380" alt="" /><br>I use a weekly goal/habit tracker spreadsheet</p>
 </td>
