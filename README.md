@@ -19,23 +19,13 @@ Love to meet people others with shared interests and see the world through the l
 </td>
 <td valign="top" align="center">
 
-
+<img src="koi/koi.gif" width="256" alt="My koi" />
 
 <sub>(awesome koi from <a href="https://github.com/yalongwastaken/git-koi">git-koi</a>)</sub>
-
 
 </td>
 </tr>
 </table>
-
-<table>
-<tr>
-<td valign="middle">
-
-
-</td>
-
-
 
 ## My favorite things
 
