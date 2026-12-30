@@ -65,7 +65,7 @@ Love to meet people others with shared interests and see the world through the l
 <table>
 <tr>
 <td valign="top" width="55%">
-<p><img src="about/about-12.webp" width="440" alt="" /><br>Wanted to reduce the CO2 in my room, so I bought some plants. Cheaped out on the pots (I can print those). Set a 20min timer on my phone, goal of conceptualizing and CAD&nbsp; self-watering pots.<br><br>They worked 1st try, I was so happy :)</p>
+<p><img src="about/about-12.webp" width="440" alt="" /><br>Wanted to reduce the CO2 in my room, so I bought some plants. Cheaped out on the pots (I can print those). Set a 20min timer on my phone, goal of conceptualizing and CAD&nbsp; self-watering pots.<br><br>They worked 1st try(pre-vibeCADing), I was so happy :)</p>
 </td>
 <td valign="top" width="45%">
 <p><img src="about/about-13.webp" width="360" alt="" /><br>Shower curtain was falling, so I 3D-printed some custom supports out of recycled plastic bottltes.<br><br><br>Also 1st try :))))</p>
@@ -73,11 +73,4 @@ Love to meet people others with shared interests and see the world through the l
 </tr>
 </table>
 
-<td valign="top" width="46%">
-<p><img src="about/about-15.webp" width="380" alt="" /><br>I use a weekly goal/habit tracker spreadsheet</p>
-</td>
-<td valign="top" width="27%">
-<p><img src="about/about-16.webp" width="220" alt="Daily checklist in Notion" /><br>tracking daily tasks on Notion</p>
-</td>
-</tr>
-</table>
+
