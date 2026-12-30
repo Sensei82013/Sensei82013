@@ -19,7 +19,10 @@ Love to meet people others with shared interests and see the world through the l
 </td>
 <td valign="top" align="center">
 
-<img src="about/about-01.webp" width="320" alt="Tobi Spitz" />
+
+
+<sub>(awesome koi from <a href="https://github.com/yalongwastaken/git-koi">git-koi</a>)</sub>
+
 
 </td>
 </tr>
@@ -29,24 +32,10 @@ Love to meet people others with shared interests and see the world through the l
 <tr>
 <td valign="middle">
 
-**Specific Interests:**<br />
-Mixing Engineering and Art.<br />
-Wildlife Photography.<br />
-Weightlifting.<br />
-Scuba diving.<br />
-Philosophy.<br />
-Drumming.<br />
 
 </td>
-<td valign="middle" align="center">
 
-<img src="koi/koi.gif" width="256" alt="My koi" />
 
-<sub>(awesome koi from <a href="https://github.com/yalongwastaken/git-koi">git-koi</a>)</sub>
-
-</td>
-</tr>
-</table>
 
 ## My favorite things
 
